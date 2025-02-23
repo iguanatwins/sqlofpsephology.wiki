@@ -17,10 +17,10 @@ select * from candidacies
 
 ```
 
-~~~
+~~
 Check if there is anyone who has never queried, if so Chat about this is a select all, the candidacies after the from is the name of the table, then look at selecting columns, maybe mention limit here.
 Mention sometimes the table address might need to two parts a schema name and the table.
-~~~
+~~
 
 The unique key (or primary key) enables what is called an index, there are few different ways to implement these, that are not massively important here, but basically it can speed up your search by sorting your information in certain ways. Unique ids also enable us to tell the number of individual objects
 
@@ -35,13 +35,13 @@ from candidacies
 
 is the same as
 
-``
+```
 select count(id)
 from candidacies
 ```
 which is also the same as
 
-``
+```
 select count(distinct id)
 from candidacies
 ```
@@ -57,8 +57,7 @@ from candidacies
 
 is **not** the same as
 
-``
-
+```
 select count(member_id)
 from candidacies
 ```
