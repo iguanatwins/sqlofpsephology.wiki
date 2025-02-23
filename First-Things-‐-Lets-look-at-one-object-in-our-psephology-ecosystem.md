@@ -1,7 +1,4 @@
-#  Unknown Pleasures - How I learned to love the object permance of the relational database
-## *encoding object orientated philosophy without the headaches of object orientated programming*
-
-### Part 1 Starting with a singular object in our election results ecosystem
+# Part 1 Starting with a singular object in our election results ecosystem
 
 Welcome to our psephology focused course on Structured Query Language, Relational Databases and Entity Relionship Diagrams. This course will look to bring together how to query, with how querying works and how the architecture (how the data is structured both within and between tables) enables us and applications to produce a result set or an answer to a question.
 
