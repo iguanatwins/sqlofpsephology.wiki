@@ -8,19 +8,30 @@ The objects[1] I refer to in the title, in the database world are referred to as
 
 **This brings us to our first practical bit:**
 
-```
-/*
 Lets return the contents of a table, candidacies, from the election results database Micheal has provided
-https://psephology-datasette-f3e7b1b7eb77.herokuapp.com/psephology
- */
+https://psephology-datasette-f3e7b1b7eb77.herokuapp.com/psephology 
+
+```
+
 select * from candidacies
 
 ```
 
-~~
-Check if there is anyone who has never queried, if so Chat about this is a select all, the candidacies after the from is the name of the table, then look at selecting columns, maybe mention limit here.
-Mention sometimes the table address might need to two parts a schema name and the table.
-~~
+Some quick notes if you've never run a query:
+1. this is a select all statement it returns all the information in your table.
+2. all queries start with a select (even if we don't have a table)
+3. the word after from is the main table we want to return the results from (we'll get into multiple tables next time), if we have a table we're referring to from will always be included.
+
+(sometimes before the table name you might put what's called the schema, you can kind of think of this as the folder the table is in, it's just a way of organising datasets that may not relate to each other or you need to separate). This isn't something we can do with our queries here.)
+
+We can limit the results we return through adding the limit clause.
+
+'''
+select * 
+from candidacies 
+limit 25
+```
+This is used limit returns if you loading pages, but we sometime use it if the data source is large and we don't want to wait for the return.
 
 The unique key (or primary key) enables what is called an index, there are few different ways to implement these, that are not massively important here, but basically it can speed up your search by sorting your information in certain ways. Unique ids also enable us to tell the number of individual objects.
 
