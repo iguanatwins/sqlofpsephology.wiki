@@ -8,7 +8,7 @@ The objects[1] I refer to in the title, in the database world are referred to as
 
 **This brings us to our first practical bit:**
 
-Lets return the contents of a table, candidacies, from the election results database Micheal has provided
+Lets return the contents of a table, candidacies, from the election results database Michael has provided
 https://psephology-datasette-f3e7b1b7eb77.herokuapp.com/psephology 
 
 ```
@@ -26,7 +26,7 @@ Some quick notes if you've never run a query:
 
 We can limit the results we return through adding the limit clause.
 
-'''
+```
 select * 
 from candidacies 
 limit 25
@@ -59,7 +59,7 @@ from candidacies
 
 
 
-While for member_id column this is a non-unique key (i.e. the value can occur ore than one time in the column) as a member can have stood as a candidate in more than one election.
+While for member_id column this is a non-unique key (i.e. the value can occur more than one time in the column) as a member can have stood as a candidate in more than one election.
 
 ```
 select count(*)
@@ -155,9 +155,8 @@ You can do other mathematical functions, divide, multiply, add, power of, modulu
 
 	* % *<this is for finding the remainder of a number, 3%2 is 1 >*
 
-There are some other mathematical function which have written functions like the aggregates, which you can look up here: https://www.postgresql.org/docs/current/functions-math.html.
+There are some other mathematical function which have written functions like the aggregates, which you can look up here: https://www.sqlite.org/lang_mathfunc.html .
 
-Just on that note - we are using what is called postgres sql, in this class, there are different flavours of SQL. The concepts and the structure are the same although there are varients in the functions, or certian ways of doing things can be different. But postgress is very similar to the SQL we use for large on prem databases SQL Server or Oracle. MySQL is a little different than the rest, but the ideas and rules in this will apply. 
 
 
 **We'll come up with a couple of questions and then work through them **
@@ -166,5 +165,5 @@ Just on that note - we are using what is called postgres sql, in this class, the
 
 [1]: I have become enamoured with a philosophy Object Orientated Philosophy which describes the world between objects and their relations https://pmc.ncbi.nlm.nih.gov/articles/PMC10365332/pdf/10.3184_003685013X13691199842803.pdf, this is very similar to how we describe a domain to create software.
 [2]: Which I am informed he's not?
-[3]: Please let me tell you about some knowledge I have about this relating to counting knife crime where they wanted to do this with the free text they use when the police record a summary of the crime they believe a crime was commited, turns out no one knew what they wanted to count.
+[3]: Please let me tell you about some knowledge I have about this relating to counting knife crime where they wanted to do this with the free text they use when the police record a summary of the crime they believe a crime was committed, turns out no one knew what they wanted to count.
 [4]: Funnily enough this is the first election I voted in.
